@@ -19,8 +19,8 @@ class studentcontroller extends Controller
     //array()
     public function studentarray(){
         $data = ['studentlist' => [
-            ['id' => '001', 'name' => 'Aldrin Sapugay', 'courseyear' => 'BSIT3B'],
-            ['id' => '002', 'name' => 'Ian Tumambing', 'courseyear' => 'BSIT3B'],
+            ['id' => '001', 'name' => 'Ian Tumambing', 'courseyear' => 'BSIT3B'],
+            ['id' => '002', 'name' => 'Aldrin Sapugay', 'courseyear' => 'BSIT3B'],
             ['id' => '003', 'name' => 'Mark Adrian Deleon', 'courseyear' => 'BSIT3B'],
             ['id' => '004', 'name' => 'Matt Villadolid', 'courseyear' => 'BSIT3B'],
             ['id' => '005', 'name' => 'Mark Lawrence Bernas', 'courseyear' => 'BSIT3B'],
@@ -44,10 +44,11 @@ class studentcontroller extends Controller
     //compact()
     public function studcompact(){
         $studentlist = [
-            ['id' => '001', 'name' => 'Aldrin Sapugay', 'courseyear' => 'BSIT3B'],
-            ['id' => '002', 'name' => 'Ian Tumambing', 'courseyear' => 'BSIT3B'],
+            ['id' => '001', 'name' => 'Ian Tumambing', 'courseyear' => 'BSIT3B'],
+            ['id' => '002', 'name' => 'Aldrin Sapugay', 'courseyear' => 'BSIT3B'],
             ['id' => '003', 'name' => 'Mark Adrian Deleon', 'courseyear' => 'BSIT3B'],
-            ['id' => '004', 'name' => 'Matt Villladolid', 'courseyear' => 'BSIT3B'],
+            ['id' => '004', 'name' => 'Matt Villadolid', 'courseyear' => 'BSIT3B'],
+            ['id' => '005', 'name' => 'Mark Lawrence Bernas', 'courseyear' => 'BSIT3B'],
         ];
             return view ('student', compact('studentlist'));
     }
