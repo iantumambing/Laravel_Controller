@@ -32,7 +32,7 @@ class studentcontroller extends Controller
     //with()
     public function studWith(){
         $student = [
-            ['id' => '001', 'name' => 'Ian Cyrus Tumambing', 'courseyear' => 'BSIT3B'],
+            ['id' => '001', 'name' => 'Ian Tumambing', 'courseyear' => 'BSIT3B'],
             ['id' => '002', 'name' => 'Aldrin Sapugay', 'courseyear' => 'BSIT3B'],
             ['id' => '003', 'name' => 'Mark Adrian Deleon', 'courseyear' => 'BSIT3B'],
             ['id' => '004', 'name' => 'Matt Villadolid', 'courseyear' => 'BSIT3B'],
